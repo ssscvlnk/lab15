@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab15", "lab15\lab15.csproj", "{62ACCF0B-5559-4E87-B42E-95315E3A3E5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clicker_WPF", "Clicker_WPF\Clicker_WPF.csproj", "{D09B9846-E010-4E42-9343-AE4ADC8689E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62ACCF0B-5559-4E87-B42E-95315E3A3E5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62ACCF0B-5559-4E87-B42E-95315E3A3E5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62ACCF0B-5559-4E87-B42E-95315E3A3E5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62ACCF0B-5559-4E87-B42E-95315E3A3E5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D09B9846-E010-4E42-9343-AE4ADC8689E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D09B9846-E010-4E42-9343-AE4ADC8689E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D09B9846-E010-4E42-9343-AE4ADC8689E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D09B9846-E010-4E42-9343-AE4ADC8689E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41EAEE6F-42F9-4015-926F-58E1FCEFB8E1}
+	EndGlobalSection
+EndGlobal
